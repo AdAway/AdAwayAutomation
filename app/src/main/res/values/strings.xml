@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AdAdaway Automation</string>
+    <string name="app_name">AdAway Automation</string>
     <string name="enable_adblock">Enable adblock</string>
     <string name="disable_adblock">Disable adblock</string>
     <string name="test_me_header">Test me first!</string>
